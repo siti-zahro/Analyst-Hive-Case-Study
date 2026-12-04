@@ -236,8 +236,12 @@ Present it as a bridge from one number to the other, never as `who's wrong`."*
 
 ---
 ### 💡Day 5: [STILL ONGOING]
-<img width="814" height="295" alt="{6E95EFB4-DDDF-4115-B15E-5C6A4F622ED1}" src="https://github.com/user-attachments/assets/5d5847ce-d6c7-4448-afbc-fd597df797b6" />
+<img width="814" height="361" alt="{EF45E895-C5C0-416A-94C5-8C5498A1A9D4}" src="https://github.com/user-attachments/assets/4d615667-12d1-4b2a-98e1-07e7633d85b7" />
 
 ### Q1: Sales by month
+Sales for each month, June to September 2026, Priya's way: UTC months, no cancelled orders.   
+One row per month, June first. Your Thursday query is in the editor to start from.
+New today: date_trunc turns a timestamp into its month. See Months under SQL for today, below the tables.
+
 ### Q2: Refunds by month
 ### Q3: Net Revenue by month
