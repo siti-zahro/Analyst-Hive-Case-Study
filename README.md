@@ -243,5 +243,55 @@ Sales for each month, June to September 2026, Priya's way: UTC months, no cancel
 One row per month, June first. Your Thursday query is in the editor to start from.
 New today: date_trunc turns a timestamp into its month. See Months under SQL for today, below the tables.
 
+#### My Query :tm:
+```sql
+-- Your Thursday query (Priya's September sales), as a starting point.
+-- Change it to show each month, June to September 2026, June first.
+-- No time zone shift today: Priya cuts months in UTC.
+  -- Your Marcus query. Change it to Priya's way: UTC months, no cancelled orders.
+  SELECT SUM(quantity*unit_price) as sales,
+    date_trunc('month', order_ts) as month
+    from order_items oi
+    JOIN orders o on oi.order_id=o.order_id
+    where order_ts >='2026-06-01' AND order_ts < '2026-10-01'
+  AND status != 'cancelled'
+GROUP BY MONTH;
+```
+**Results:** 
+|sales	| month|
+|:---|:---|
+| 235220.00	| 2026-06-01 00:00:00| 
+| 238112.00	| 2026-07-01 00:00:00| 
+| 248893.00	| 2026-08-01 00:00:00| 
+| 266789.00	| 2026-09-01 00:00:00| 
+
 ### Q2: Refunds by month
+Refund dollars for each month, June to September 2026 (the total amount refunded, not the number of refunds),   
+each refund counted once. One row per month, June first.
+
+#### My Query :tm:
+```sql
+-- Refunds per month. Count each refund once:
+-- the duplicates were logged at different times, so compare the month, not the exact time.
+SELECT SUM(amount) as refunded, MONTH
+FROM(SELECT DISTINCT amount, order_id,
+  DATE_TRUNC('month', refund_ts) as MONTH
+FROM refunds
+  )
+  WHERE MONTH >= '2026-06-01' AND MONTH < '2026-10-01'
+  GROUP BY MONTH 
+  ORDER BY MONTH;
+```
+**Results:** 
+refunded	MONTH
+3245.00	2026-06-01 00:00:00
+4303.00	2026-07-01 00:00:00
+4404.00	2026-08-01 00:00:00
+8068.00	2026-09-01 00:00:00
+
 ### Q3: Net Revenue by month
+
+
+#### My Query :tm:
+
+**Results:** 
