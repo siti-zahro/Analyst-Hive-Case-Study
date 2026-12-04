@@ -47,7 +47,7 @@ You learn what one row means, and you start to notice what looks odd."*
 **Me:** Ask Dana how she defines active: over what time window, and should anyone be left out?   
 **Dana:** Thank you for asking instead of guessing. I'll send you the exact definition as soon as you start the ticket.
 
-#### My Query:tm:
+#### My Query :tm:
 ```sql
 select count(DISTINCT o.customer_id)
 FROM customers c
@@ -72,7 +72,7 @@ so the next person gets the same answer."*
 ### Q1: Count the refunds
 How many refunds were logged in September 2026? Just the number.
 
-#### My Query:tm:
+#### My Query :tm:
 ```sql
 -- Look at a few refunds first, then count September's.
 SELECT COUNT(Refund_id)
@@ -84,7 +84,7 @@ WHERE refund_ts >= '2026-09-01' AND refund_ts <'2026-10-01'
 ### Q2:  Look for duplicates
 An order is normally refunded once, at most. How many orders have more than one refund logged in September 2026?
 
-#### My Query:tm:
+#### My Query :tm:
 ```sql
 -- Your count from the last step. Change it to find orders with more than one refund.
   -- Look at a few refunds first, then count September's.
@@ -102,7 +102,7 @@ WHERE refunded>1
 ### Q3: Find the real culprit
 Now the real question. With each refund counted once, which product is costing us the most in refund dollars in September? Dollars, not the number of refunds. Just send me the product.
 
-#### My Query:tm:
+#### My Query :tm:
 ```sql
 -- September's refunds, each counted once.
 -- Next: join to order_items and products, and add up the dollars per product.
@@ -145,7 +145,7 @@ Then look at the reason column: 59 of the dispenser's refunds say "leaking lid".
 ### Q1: Marcus's number
 Start with Marcus. Rebuild Gross Sales for September 2026 his team's way: every order placed, any status, with the month cut in Eastern time.
 
-#### My Query:tm:
+#### My Query :tm:
 ```sql
 with eastern as(
   select order_id, order_ts - INTERVAL '4 HOUR' as tanggal
@@ -161,7 +161,7 @@ where tanggal >='2026-09-01' AND tanggal < '2026-10-01'
 ### Q2: Priya's sales
 Now Priya's side, starting with sales: September 2026 sales, leaving out cancelled orders, with the month cut in UTC (no time shift). Don't subtract refunds yet.
 
-#### My Query:tm:
+#### My Query :tm:
 ```sql
 -- Your Marcus query. Change it to Priya's way: UTC months, no cancelled orders.
 SELECT SUM(quantity*unit_price) as sales
@@ -175,7 +175,7 @@ AND status != 'cancelled'
 ### Q3: Subtract the refunds
 Last step: subtract September's refunds, each counted once (remember Wednesday). Finance counts refunds by when they were logged (refund_ts in September), not by when the order was placed. That should land on Priya's number.
 
-#### My Query:tm:
+#### My Query :tm:
 ```sql
 -- Your sales query from the last step, as a CTE (a named query you can use below).
 -- Add September's refunds and subtract them.
