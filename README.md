@@ -2,9 +2,9 @@
 5-day simulated analyst job at Goldcomb Goods from [Analyst Hive](analysthive.io/analyst-week).  
 
 ---
-### Quick Links
-- [Database](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#floppy_diskdatabase)
-- [Daily Task/Day 1](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#daily-tasks)   
+### 🔗Quick Links
+[Database](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#floppy_diskdatabase)
+[Daily Task/Day 1](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#daily-tasks)   
   • [Day 2](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-2-defined-a-business-metric-before-measuring-it)   
   • [Day 3](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-3-caught-a-sata-quality-problem)   
   • [Day 4](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-4-reconciled-two-departments-conflicting-numbers)   
@@ -34,8 +34,9 @@ Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET 
 **Jordan,** <samp>Customer Support Lead</samp>    
 *"Hi from Support! We talk to customers all day, so if you ever wonder what they're saying, just ask."*
 
+
 ## :floppy_disk:Database
-Resource: [Analyst Hive](analysthive.io/analyst-week)   
+Data Source: [Analyst Hive](analysthive.io/analyst-week)   
 
 <img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />
 <br><br>
