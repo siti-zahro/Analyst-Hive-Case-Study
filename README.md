@@ -28,7 +28,7 @@ Resource: [Analyst Hive](analysthive.io/analyst-week)
 ### 💡Day 1: Explored the new database
 <img width="644" height="359" alt="{6712B6BD-6804-4882-8F42-4B3863F72D01}" src="https://github.com/user-attachments/assets/7f692fd9-62cb-4cfe-b698-97169253209d" />
 
-#### My Query:tm:
+#### My Query :tm:
 ```sql
   SELECT COUNT(customer_id) FROM customers
 ```
