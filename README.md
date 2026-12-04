@@ -1,6 +1,15 @@
 # :chart_with_upwards_trend:Analyst Hive: Study Case
 5-day simulated analyst job at Goldcomb Goods from [Analyst Hive](analysthive.io/analyst-week).  
 
+---
+### Quick Links
+- [Database]()
+- [Daily Task]()
+  [Day 1]()
+  [Day 2]()
+  [Day 3]()
+  [Day 4]()
+
 ## 📌Scenario
 I take role as a Junior Data Analyst at Goldcomb Goods Company, a fake online store.   
 Goldcomb Goods doesn't exist. It's a simulation.   
