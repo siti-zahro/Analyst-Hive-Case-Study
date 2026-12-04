@@ -4,10 +4,11 @@
 ## Scenario
 I take role as a Junior Data Analyst at Goldcomb Goods Company.
 Goldcomb Goods doesn't exist. It's a simulation. But the messy data, the vague questions and the 8am tickets are what the job actually looks like.
-Five days. Five SQL tickets. One performance review.
+Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET each morning, Monday to Friday.
 
 ## Goldcomb Goods Database
 <img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />   
+
 <img width="295" height="218" alt="{3680DA56-F9B0-4F4F-8C65-B725B3543176}" src="https://github.com/user-attachments/assets/3e4247fc-ed92-4b3e-b316-ab81af99e66a" />
 
 <img width="293" height="179" alt="{27AE1AD6-CD72-41D7-AB0B-2834999D94B5}" src="https://github.com/user-attachments/assets/013292ce-a34c-421e-a2f7-b40cc206cf6b" />
@@ -23,7 +24,8 @@ Five days. Five SQL tickets. One performance review.
 
 ## Daily Tasks
 ### Day 1
-<img width="644" height="359" alt="{6712B6BD-6804-4882-8F42-4B3863F72D01}" src="https://github.com/user-attachments/assets/7f692fd9-62cb-4cfe-b698-97169253209d" />   
+<img width="644" height="359" alt="{6712B6BD-6804-4882-8F42-4B3863F72D01}" src="https://github.com/user-attachments/assets/7f692fd9-62cb-4cfe-b698-97169253209d" />
+
 ### My Query
 ```sql
   SELECT COUNT(customer_id) FROM customers
@@ -55,7 +57,7 @@ AND is_test_account = 'false'
 ### Q1: Count the refunds
 How many refunds were logged in September 2026? Just the number.
 
-### My Query
+#### My Query
 ```sql
 -- Look at a few refunds first, then count September's.
 SELECT COUNT(Refund_id)
@@ -67,7 +69,7 @@ WHERE refund_ts >= '2026-09-01' AND refund_ts <'2026-10-01'
 ### Q2:  Look for duplicates
 An order is normally refunded once, at most. How many orders have more than one refund logged in September 2026?
 
-### My Query
+#### My Query
 ```sql
 -- Your count from the last step. Change it to find orders with more than one refund.
   -- Look at a few refunds first, then count September's.
@@ -85,7 +87,7 @@ WHERE refunded>1
 ### Q3: Find the real culprit
 Now the real question. With each refund counted once, which product is costing us the most in refund dollars in September? Dollars, not the number of refunds. Just send me the product.
 
-### My Query
+#### My Query
 ```sql
 -- September's refunds, each counted once.
 -- Next: join to order_items and products, and add up the dollars per product.
@@ -110,3 +112,25 @@ SELECT product_name
 FROM X
 ```
 **Results:** Drip-Free Glass Honey Dispenser
+
+### Day 4
+<img width="646" height="312" alt="{591EA12A-46AA-459C-9C03-230AB63E0B51}" src="https://github.com/user-attachments/assets/703764b5-cff0-459b-b4d5-bce4f32c0670" />
+
+### Before I dig in, what would I ask Marcus and Priya?
+**You:** Can you each send me your spreadsheet?
+**Dana:** Their spreadsheets are a mess. Rebuild both numbers from the raw data instead. The definitions are in the glossary.
+
+### Q1: Marcus's number
+Start with Marcus. Rebuild Gross Sales for September 2026 his team's way: every order placed, any status, with the month cut in Eastern time.
+
+### My Query
+```sql
+with eastern as(
+  select order_id, order_ts - INTERVAL '4 HOUR' as tanggal
+  FROM orders)
+
+SELECT SUM(quantity*unit_price) as sales
+from order_items oi
+JOIN eastern e on oi.order_id=e.order_id
+where tanggal >='2026-09-01' AND tanggal < '2026-10-01'
+```
