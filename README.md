@@ -8,6 +8,8 @@ But the messy data, the vague questions and the 8am tickets are what the job act
 Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET each morning, Monday to Friday.
 
 ## Database
+Resource: [Analyst Hive](analysthive.io/analyst-week)   
+
 <img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />
 <br><br>
 <img width="295" height="218" alt="{3680DA56-F9B0-4F4F-8C65-B725B3543176}" src="https://github.com/user-attachments/assets/3e4247fc-ed92-4b3e-b316-ab81af99e66a" />
@@ -21,8 +23,6 @@ Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET 
 <img width="297" height="199" alt="{C9586590-CA99-4D0C-8CE9-1E31BB6AE39B}" src="https://github.com/user-attachments/assets/9bfc019d-4fb1-491e-9b1f-ed1ab13891cd" />
 
 <img width="298" height="145" alt="{15503994-675E-4631-A73F-500F6155A422}" src="https://github.com/user-attachments/assets/3b25e559-3007-4c47-86a5-8b902b1edf42" />
-
-Resource: [Analyst Hive](analysthive.io/analyst-week)
 
 ## Daily Tasks
 ### Day 1: Explored the new database
