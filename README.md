@@ -12,19 +12,19 @@ Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET 
 <br><br>
 
 **Hana Founder**   
-*Welcome to Goldcomb! We started with three hives and a market stand. Really glad you're here to help us make sense of it all.*
+*"Welcome to Goldcomb! We started with three hives and a market stand. Really glad you're here to help us make sense of it all."*
 
 **Dana Analytics Manager**   
-*So happy you're joining! Your first ticket lands Monday at 8am. Don't overthink it, just dig in.*
+*"So happy you're joining! Your first ticket lands Monday at 8am. Don't overthink it, just dig in."*
 
 **Marcus VP of Sales**   
-*Welcome aboard!! More data firepower, love it. I'll have some numbers for you soon 📈*
+*"Welcome aboard!! More data firepower, love it. I'll have some numbers for you soon 📈"*
 
 **Priya Finance Lead**   
-*Welcome to the team. If you ever need a number checked twice, I'm your person.*
+*"Welcome to the team. If you ever need a number checked twice, I'm your person."*
 
 **Jordan Customer Support Lead**   
-*Hi from Support! We talk to customers all day, so if you ever wonder what they're saying, just ask.*
+*"Hi from Support! We talk to customers all day, so if you ever wonder what they're saying, just ask."*
 
 ## :floppy_disk:Database
 Resource: [Analyst Hive](analysthive.io/analyst-week)   
