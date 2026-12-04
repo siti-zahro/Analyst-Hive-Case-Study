@@ -232,3 +232,5 @@ FROM s, y
 *"Here's the gap, step by step.   
 About half is the time zone: Sales' Sept 30 evening flash sale counts as September in Eastern time but lands on Oct 1 in UTC. About a third is cancelled orders, which Finance leaves out. The rest is refunds, which Finance subtracts.   
 Present it as a bridge from one number to the other, never as `who's wrong`."*
+
+### 💡Day 5: 
