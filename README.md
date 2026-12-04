@@ -11,19 +11,19 @@ Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET 
 <img width="985" height="279" alt="{F2837C29-86CD-4D66-A82F-408329F65643}" src="https://github.com/user-attachments/assets/58266119-9dd2-43cc-93c9-2cf62ba7bc19" />
 <br><br>
 
-**Hana** <span style="color: gray;">Founder</span>   
+**Hana** <sub>Founder</sub>   
 *"Welcome to Goldcomb! We started with three hives and a market stand. Really glad you're here to help us make sense of it all."*
 
-**Dana** <span style="color: gray;">Analytics Manager</span>   
+**Dana** <sub>Analytics Manager</sub>   
 *"So happy you're joining! Your first ticket lands Monday at 8am. Don't overthink it, just dig in."*
 
-**Marcus** <span style="color: gray;">VP of Sales</span>     
+**Marcus** <sub>VP of Sales</sub>     
 *"Welcome aboard!! More data firepower, love it. I'll have some numbers for you soon 📈"*
 
-**Priya** <span style="color: gray;">Finance Lead</span>    
+**Priya** <sub>Finance Lead</sub>    
 *"Welcome to the team. If you ever need a number checked twice, I'm your person."*
 
-**Jordan** <span style="color: gray;">Customer Support Lead</span>    
+**Jordan** <sub>Customer Support Lead</sub>    
 *"Hi from Support! We talk to customers all day, so if you ever wonder what they're saying, just ask."*
 
 ## :floppy_disk:Database
