@@ -235,7 +235,7 @@ About half is the time zone: Sales' Sept 30 evening flash sale counts as Septemb
 Present it as a bridge from one number to the other, never as `who's wrong`."*
 
 ---
-### 💡Day 5:
+### 💡Day 5: Briefed leadership with three clear findings
 <img width="814" height="361" alt="{EF45E895-C5C0-416A-94C5-8C5498A1A9D4}" src="https://github.com/user-attachments/assets/4d615667-12d1-4b2a-98e1-07e7633d85b7" />
 
 ### Q1: Sales by month
