@@ -1,2 +1,112 @@
 # Analyst-Hive-Study-Case
-7-day simulated analyst job at Goldcomb Goods Company
+5-day simulated analyst job at Goldcomb Goods
+
+## Scenario
+I take role as a Junior Data Analyst at Goldcomb Goods Company.
+Goldcomb Goods doesn't exist. It's a simulation. But the messy data, the vague questions and the 8am tickets are what the job actually looks like.
+Five days. Five SQL tickets. One performance review.
+
+## Goldcomb Goods Database
+<img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />   
+<img width="295" height="218" alt="{3680DA56-F9B0-4F4F-8C65-B725B3543176}" src="https://github.com/user-attachments/assets/3e4247fc-ed92-4b3e-b316-ab81af99e66a" />
+
+<img width="293" height="179" alt="{27AE1AD6-CD72-41D7-AB0B-2834999D94B5}" src="https://github.com/user-attachments/assets/013292ce-a34c-421e-a2f7-b40cc206cf6b" />
+
+<img width="293" height="231" alt="{CA27902F-3093-4468-8302-7DD61D672A56}" src="https://github.com/user-attachments/assets/4e8999bf-d8f7-44ef-b075-8476e6532fc6" />
+
+<img width="293" height="180" alt="{AA7F235A-9228-423A-82A2-880BA3942FA6}" src="https://github.com/user-attachments/assets/3f48cd71-718d-4b42-8e93-c338c1dc3bc0" />
+
+<img width="297" height="199" alt="{C9586590-CA99-4D0C-8CE9-1E31BB6AE39B}" src="https://github.com/user-attachments/assets/9bfc019d-4fb1-491e-9b1f-ed1ab13891cd" />
+
+<img width="298" height="145" alt="{15503994-675E-4631-A73F-500F6155A422}" src="https://github.com/user-attachments/assets/3b25e559-3007-4c47-86a5-8b902b1edf42" />
+
+
+## Daily Tasks
+### Day 1
+<img width="644" height="359" alt="{6712B6BD-6804-4882-8F42-4B3863F72D01}" src="https://github.com/user-attachments/assets/7f692fd9-62cb-4cfe-b698-97169253209d" />   
+### My Query
+```sql
+  SELECT COUNT(customer_id) FROM customers
+```
+**Results:** 49478
+
+### Day 2
+<img width="651" height="331" alt="{41E0A6CD-DF6A-4B4A-BE0B-465091712C57}" src="https://github.com/user-attachments/assets/d4467811-2cc0-4ae5-b267-5f06b83f2650" />
+
+### What do I do before counting again?
+**Me:** Ask Dana how she defines active: over what time window, and should anyone be left out?   
+**Dana:** Thank you for asking instead of guessing. I'll send you the exact definition as soon as you start the ticket.
+
+### My Query
+```sql
+select count(DISTINCT o.customer_id)
+FROM customers c
+JOIN orders o
+ON c.customer_id=o.customer_id
+WHERE status <> 'cancelled'
+AND order_ts > '2025-10-01' AND order_ts < '2026-10-01'
+AND is_test_account = 'false'
+```
+**Results:** 20100
+
+### Day 3
+<img width="647" height="330" alt="{8FE39CDC-C9E8-4BE4-9904-3D87BC362819}" src="https://github.com/user-attachments/assets/75497679-58c6-422b-ba83-ab65ae158b50" />
+
+### Q1: Count the refunds
+How many refunds were logged in September 2026? Just the number.
+
+### My Query
+```sql
+-- Look at a few refunds first, then count September's.
+SELECT COUNT(Refund_id)
+FROM refunds
+WHERE refund_ts >= '2026-09-01' AND refund_ts <'2026-10-01'
+```
+**Results:** 221
+
+### Q2:  Look for duplicates
+An order is normally refunded once, at most. How many orders have more than one refund logged in September 2026?
+
+### My Query
+```sql
+-- Your count from the last step. Change it to find orders with more than one refund.
+  -- Look at a few refunds first, then count September's.
+WITH Y AS(SELECT COUNT(refund_id) AS refunded
+FROM refunds
+WHERE refund_ts >= '2026-09-01' AND refund_ts <'2026-10-01'
+GROUP BY order_id)
+
+  SELECT COUNT(*)
+FROM Y
+WHERE refunded>1
+```
+**Results:** 55
+
+### Q3: Find the real culprit
+Now the real question. With each refund counted once, which product is costing us the most in refund dollars in September? Dollars, not the number of refunds. Just send me the product.
+
+### My Query
+```sql
+-- September's refunds, each counted once.
+-- Next: join to order_items and products, and add up the dollars per product.
+WITH y as(SELECT DISTINCT order_id, amount
+FROM refunds
+WHERE refund_ts >= '2026-09-01'
+  AND refund_ts < '2026-10-01'),
+
+X AS(
+  SELECT SUM(amount), product_name
+  FROM(
+  SELECT *, product_name
+  FROM Y
+  JOIN order_items oi ON y.order_id=oi.order_id
+  JOIN products p ON oi.product_id=p.product_id
+  )
+  GROUP BY product_id, product_name
+  ORDER BY SUM(amount) DESC
+  LIMIT 1)
+
+SELECT product_name
+FROM X
+```
+**Results:** Drip-Free Glass Honey Dispenser
