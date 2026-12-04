@@ -1,7 +1,7 @@
 # Analyst Hive: Study Case
 5-day simulated analyst job at Goldcomb Goods
 
-## Scenario
+## 📌Scenario
 I take role as a Junior Data Analyst at Goldcomb Goods Company, a fake online store.   
 Goldcomb Goods doesn't exist. It's a simulation.   
 But the messy data, the vague questions and the 8am tickets are what the job actually looks like.   
@@ -13,19 +13,19 @@ Resource: [Analyst Hive](analysthive.io/analyst-week)
 <img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />
 <br><br>
 <img width="295" height="218" alt="{3680DA56-F9B0-4F4F-8C65-B725B3543176}" src="https://github.com/user-attachments/assets/3e4247fc-ed92-4b3e-b316-ab81af99e66a" />
-
+&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="293" height="179" alt="{27AE1AD6-CD72-41D7-AB0B-2834999D94B5}" src="https://github.com/user-attachments/assets/013292ce-a34c-421e-a2f7-b40cc206cf6b" />
-
+&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="293" height="231" alt="{CA27902F-3093-4468-8302-7DD61D672A56}" src="https://github.com/user-attachments/assets/4e8999bf-d8f7-44ef-b075-8476e6532fc6" />
-
+&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="293" height="180" alt="{AA7F235A-9228-423A-82A2-880BA3942FA6}" src="https://github.com/user-attachments/assets/3f48cd71-718d-4b42-8e93-c338c1dc3bc0" />
-
+&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="297" height="199" alt="{C9586590-CA99-4D0C-8CE9-1E31BB6AE39B}" src="https://github.com/user-attachments/assets/9bfc019d-4fb1-491e-9b1f-ed1ab13891cd" />
-
+&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="298" height="145" alt="{15503994-675E-4631-A73F-500F6155A422}" src="https://github.com/user-attachments/assets/3b25e559-3007-4c47-86a5-8b902b1edf42" />
 
-## Daily Tasks
-### Day 1: Explored the new database
+## 🎯Daily Tasks
+### 💡Day 1: Explored the new database
 <img width="644" height="359" alt="{6712B6BD-6804-4882-8F42-4B3863F72D01}" src="https://github.com/user-attachments/assets/7f692fd9-62cb-4cfe-b698-97169253209d" />
 
 #### My Query
@@ -34,8 +34,12 @@ Resource: [Analyst Hive](analysthive.io/analyst-week)
 ```
 **Results:** 49478
 
+### ☕performance review
+*Senior analyst note*    
+Before you count anything, look at a few rows first (SELECT * FROM customers LIMIT 10). You learn what one row means, and you start to notice what looks odd.
+
 ---
-### Day 2: Defined a business metric before measuring it
+### 💡Day 2: Defined a business metric before measuring it
 <img width="651" height="331" alt="{41E0A6CD-DF6A-4B4A-BE0B-465091712C57}" src="https://github.com/user-attachments/assets/d4467811-2cc0-4ae5-b267-5f06b83f2650" />
 
 ### What do I do before counting again?
@@ -54,8 +58,12 @@ AND is_test_account = 'false'
 ```
 **Results:** 20100
 
+### ☕performance review
+*Senior analyst note*   
+Undefined metrics cause more 'wrong' numbers than bad SQL does. Write the definition down (time window, who's excluded, which statuses count) and send it with the number, so the next person gets the same answer.
+
 ---
-### Day 3: Caught a sata quality problem
+### 💡Day 3: Caught a sata quality problem
 <img width="647" height="330" alt="{8FE39CDC-C9E8-4BE4-9904-3D87BC362819}" src="https://github.com/user-attachments/assets/75497679-58c6-422b-ba83-ab65ae158b50" />
 
 ### Q1: Count the refunds
@@ -117,8 +125,12 @@ FROM X
 ```
 **Results:** Drip-Free Glass Honey Dispenser
 
+### ☕performance review
+*Senior analyst note*   
+When a number jumps, check the data before you blame the business. System migrations, duplicate loads and changed definitions cause more spikes than customers do. Then look at the reason column: 59 of the dispenser's refunds say "leaking lid". That's the story leadership needs.
+
 ---
-### Day 4: Reconciled two departments conflicting numbers
+### 💡Day 4: Reconciled two departments conflicting numbers
 <img width="646" height="312" alt="{591EA12A-46AA-459C-9C03-230AB63E0B51}" src="https://github.com/user-attachments/assets/703764b5-cff0-459b-b4d5-bce4f32c0670" />
 
 ### Before I dig in, what would I ask Marcus and Priya?
@@ -155,7 +167,8 @@ AND status != 'cancelled'
 ```
 **Results:** 266789
 
-### Q2: 
+### Q3: Subtract the refunds
+Last step: subtract September's refunds, each counted once (remember Wednesday). Finance counts refunds by when they were logged (refund_ts in September), not by when the order was placed. That should land on Priya's number.
 
 #### My Query
 ```sql
@@ -183,3 +196,7 @@ FROM s, y
 ```
 
 **Results:** 258721
+
+### ☕performance review
+*Senior analyst note*   
+Here's the gap, step by step. About half is the time zone: Sales' Sept 30 evening flash sale counts as September in Eastern time but lands on Oct 1 in UTC. About a third is cancelled orders, which Finance leaves out. The rest is refunds, which Finance subtracts. Present it as a bridge from one number to the other, never as "who's wrong".
