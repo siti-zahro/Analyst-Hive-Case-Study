@@ -36,7 +36,8 @@ Resource: [Analyst Hive](analysthive.io/analyst-week)
 
 ### ☕performance review
 *Senior analyst note*    
-Before you count anything, look at a few rows first (SELECT * FROM customers LIMIT 10). You learn what one row means, and you start to notice what looks odd.
+Before you count anything, look at a few rows first (SELECT * FROM customers LIMIT 10).   
+You learn what one row means, and you start to notice what looks odd.
 
 ---
 ### 💡Day 2: Defined a business metric before measuring it
@@ -60,7 +61,8 @@ AND is_test_account = 'false'
 
 ### ☕performance review
 *Senior analyst note*   
-Undefined metrics cause more 'wrong' numbers than bad SQL does. Write the definition down (time window, who's excluded, which statuses count) and send it with the number, so the next person gets the same answer.
+Undefined metrics cause more 'wrong' numbers than bad SQL does.   
+Write the definition down (time window, who's excluded, which statuses count) and send it with the number, so the next person gets the same answer.
 
 ---
 ### 💡Day 3: Caught a sata quality problem
@@ -127,7 +129,9 @@ FROM X
 
 ### ☕performance review
 *Senior analyst note*   
-When a number jumps, check the data before you blame the business. System migrations, duplicate loads and changed definitions cause more spikes than customers do. Then look at the reason column: 59 of the dispenser's refunds say "leaking lid". That's the story leadership needs.
+When a number jumps, check the data before you blame the business.   
+System migrations, duplicate loads and changed definitions cause more spikes than customers do.   
+Then look at the reason column: 59 of the dispenser's refunds say "leaking lid". That's the story leadership needs.
 
 ---
 ### 💡Day 4: Reconciled two departments conflicting numbers
@@ -199,4 +203,7 @@ FROM s, y
 
 ### ☕performance review
 *Senior analyst note*   
-Here's the gap, step by step. About half is the time zone: Sales' Sept 30 evening flash sale counts as September in Eastern time but lands on Oct 1 in UTC. About a third is cancelled orders, which Finance leaves out. The rest is refunds, which Finance subtracts. Present it as a bridge from one number to the other, never as "who's wrong".
+Here's the gap, step by step.   
+About half is the time zone: Sales' Sept 30 evening flash sale counts as September in Eastern time but lands on Oct 1 in UTC.   
+About a third is cancelled orders, which Finance leaves out. The rest is refunds, which Finance subtracts.   
+Present it as a bridge from one number to the other, never as "who's wrong".
