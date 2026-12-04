@@ -1,7 +1,7 @@
 # :chart_with_upwards_trend:Analyst Hive: Study Case
 5-day simulated analyst job at Goldcomb Goods from [Analyst Hive](analysthive.io/analyst-week).   
-Started from exploring the [database](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#floppy_diskdatabase).   
-Then do the daily tasks provided: [Day 1](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#daily-tasks), 
+Started from exploring the [database](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#floppy_diskdatabase),
+then do the daily tasks provided: [Day 1](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#daily-tasks), 
 [Day 2](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-2-defined-a-business-metric-before-measuring-it), 
 [Day 3](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-3-caught-a-sata-quality-problem), 
 [Day 4](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-4-reconciled-two-departments-conflicting-numbers).   
