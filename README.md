@@ -4,8 +4,8 @@ Started from exploring the [database](https://github.com/siti-zahro/Analyst-Hive
 then do the daily tasks provided: [Day 1](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#daily-tasks), 
 [Day 2](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-2-defined-a-business-metric-before-measuring-it), 
 [Day 3](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-3-caught-a-sata-quality-problem), 
-[Day 4](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-4-reconciled-two-departments-conflicting-numbers), and 
-[Day 5](https://github.com/siti-zahro/Analyst-Hive-Study-Case/blob/main/README.md#day-5-still-ongoing).
+[Day 4](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-4-reconciled-two-departments-conflicting-numbers), 
+[Day 5](https://github.com/siti-zahro/Analyst-Hive-Study-Case/blob/main/README.md#day-5-still-ongoing), and [summary]().
 
 ## 📌Scenario
 I take role as a Junior Data Analyst at Goldcomb Goods Company, a fake online store.   
@@ -343,8 +343,7 @@ JOIN refunded r ON r.month = s.month
 **Senior analyst note**  
 *"A good summary leads with the number, says why it matters, and leaves out the work. Leadership doesn't need your SQL. They need to know what changed and what to do about it."*
 
----
-## Summary
+## :hourglass:Summary
 - Your three findings for Marcus
 Your numbers check out. Now the part that matters most: what should leadership take away?
 Write **three findings** from your whole week, not just today's ticket, a sentence or two each. Lead with the number, then say why it matters.
@@ -359,7 +358,8 @@ Your numbers and everything you found this week are on the right. Use them for y
 3. Sales Performance and Refunds   
    Marcus generated $299,482 in revenue compared to Priya's $258,721, outperforming Priya by $40,761. Meanwhile, the Drip-Free Glass Honey Dispenser was identified as the main refund culprit, suggesting a need to investigate potential product quality or customer satisfaction issues.
 
-### Overall Feedback
+---
+### :love_letter:Overall Feedback
 > You didn't just answer the questions.   
 You checked whether they were the right questions, and whether the data could be trusted, before you sent a number.   
 That habit is what separates analysts from people who can write SQL.
