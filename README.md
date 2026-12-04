@@ -7,7 +7,7 @@ Goldcomb Goods doesn't exist. It's a simulation.
 But the messy data, the vague questions and the 8am tickets are what the job actually looks like.   
 Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET each morning, Monday to Friday.
 
-## Database
+## :hourglass_flowing_sand:Database
 Resource: [Analyst Hive](analysthive.io/analyst-week)   
 
 <img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />
