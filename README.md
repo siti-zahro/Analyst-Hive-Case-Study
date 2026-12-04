@@ -3,12 +3,11 @@
 
 ---
 ### Quick Links
-- [Database]()
-- [Daily Task]()
-  [Day 1]()
-  [Day 2]()
-  [Day 3]()
-  [Day 4]()
+- [Database](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#floppy_diskdatabase)
+- [Daily Task/Day 1](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#daily-tasks)
+  [Day 2](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-2-defined-a-business-metric-before-measuring-it)
+  [Day 3](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-3-caught-a-sata-quality-problem)
+  [Day 4](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-4-reconciled-two-departments-conflicting-numbers)
 
 ## 📌Scenario
 I take role as a Junior Data Analyst at Goldcomb Goods Company, a fake online store.   
@@ -233,6 +232,6 @@ FROM s, y
 ### ☕Performance Review
 **Senior analyst note**   
 *"Here's the gap, step by step.   
-About half is the time zone: Sales' Sept 30 evening flash sale counts as September in Eastern time but lands on Oct 1 in UTC.   
-About a third is cancelled orders, which Finance leaves out. The rest is refunds, which Finance subtracts.   
+About half is the time zone: Sales' Sept 30 evening flash sale counts as September in Eastern time but lands on Oct 1 in UTC. About a third is cancelled orders, which Finance leaves out.   
+The rest is refunds, which Finance subtracts.   
 Present it as a bridge from one number to the other, never as "who's wrong"."*
