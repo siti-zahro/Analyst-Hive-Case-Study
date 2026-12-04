@@ -32,6 +32,7 @@ Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET 
   SELECT COUNT(customer_id) FROM customers
 ```
 **Results:** 49478
+
 ---
 ### Day 2: Defined a business metric before measuring it
 <img width="651" height="331" alt="{41E0A6CD-DF6A-4B4A-BE0B-465091712C57}" src="https://github.com/user-attachments/assets/d4467811-2cc0-4ae5-b267-5f06b83f2650" />
@@ -51,6 +52,7 @@ AND order_ts > '2025-10-01' AND order_ts < '2026-10-01'
 AND is_test_account = 'false'
 ```
 **Results:** 20100
+
 ---
 ### Day 3: Caught a sata quality problem
 <img width="647" height="330" alt="{8FE39CDC-C9E8-4BE4-9904-3D87BC362819}" src="https://github.com/user-attachments/assets/75497679-58c6-422b-ba83-ab65ae158b50" />
@@ -113,6 +115,7 @@ SELECT product_name
 FROM X
 ```
 **Results:** Drip-Free Glass Honey Dispenser
+
 ---
 ### Day 4: Reconciled two departments conflicting numbers
 <img width="646" height="312" alt="{591EA12A-46AA-459C-9C03-230AB63E0B51}" src="https://github.com/user-attachments/assets/703764b5-cff0-459b-b4d5-bce4f32c0670" />
