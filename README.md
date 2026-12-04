@@ -236,3 +236,8 @@ Present it as a bridge from one number to the other, never as `who's wrong`."*
 
 ---
 ### 💡Day 5: [STILL ONGOING]
+<img width="814" height="295" alt="{6E95EFB4-DDDF-4115-B15E-5C6A4F622ED1}" src="https://github.com/user-attachments/assets/5d5847ce-d6c7-4448-afbc-fd597df797b6" />
+
+### Q1: Sales by month
+### Q2: Refunds by month
+### Q3: Net Revenue by month
