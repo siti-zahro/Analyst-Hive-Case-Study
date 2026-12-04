@@ -7,6 +7,23 @@ Goldcomb Goods doesn't exist. It's a simulation.
 But the messy data, the vague questions and the 8am tickets are what the job actually looks like.   
 Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET each morning, Monday to Friday.
 
+### Meet The Team
+<img width="985" height="279" alt="{F2837C29-86CD-4D66-A82F-408329F65643}" src="https://github.com/user-attachments/assets/58266119-9dd2-43cc-93c9-2cf62ba7bc19" />   
+#### Hana Founder
+*Welcome to Goldcomb! We started with three hives and a market stand. Really glad you're here to help us make sense of it all.*
+
+#### Dana Analytics Manager
+*So happy you're joining! Your first ticket lands Monday at 8am. Don't overthink it, just dig in.*
+
+#### Marcus VP of Sales
+*Welcome aboard!! More data firepower, love it. I'll have some numbers for you soon 📈*
+
+#### Priya Finance Lead
+*Welcome to the team. If you ever need a number checked twice, I'm your person.*
+
+#### Jordan Customer Support Lead
+*Hi from Support! We talk to customers all day, so if you ever wonder what they're saying, just ask.*
+
 ## :floppy_disk:Database
 Resource: [Analyst Hive](analysthive.io/analyst-week)   
 
