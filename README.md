@@ -2,13 +2,13 @@
 5-day simulated analyst job at Goldcomb Goods
 
 ## Scenario
-I take role as a Junior Data Analyst at Goldcomb Goods Company.
-Goldcomb Goods doesn't exist. It's a simulation. But the messy data, the vague questions and the 8am tickets are what the job actually looks like.
+I take role as a Junior Data Analyst at Goldcomb Goods Company.   
+Goldcomb Goods doesn't exist. It's a simulation. But the messy data, the vague questions and the 8am tickets are what the job actually looks like.   
 Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET each morning, Monday to Friday.
 
 ## Goldcomb Goods Database
-<img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />      
-
+<img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />
+<br><br>
 <img width="295" height="218" alt="{3680DA56-F9B0-4F4F-8C65-B725B3543176}" src="https://github.com/user-attachments/assets/3e4247fc-ed92-4b3e-b316-ab81af99e66a" />
 
 <img width="293" height="179" alt="{27AE1AD6-CD72-41D7-AB0B-2834999D94B5}" src="https://github.com/user-attachments/assets/013292ce-a34c-421e-a2f7-b40cc206cf6b" />
