@@ -1,4 +1,4 @@
-# Analyst Hive: Study Case
+# :chart_with_upwards_trend:Analyst Hive: Study Case
 5-day simulated analyst job at Goldcomb Goods
 
 ## 📌Scenario
@@ -25,7 +25,7 @@ Resource: [Analyst Hive](analysthive.io/analyst-week)
 <img width="298" height="145" alt="{15503994-675E-4631-A73F-500F6155A422}" src="https://github.com/user-attachments/assets/3b25e559-3007-4c47-86a5-8b902b1edf42" />
 
 ## 🎯Daily Tasks
-### 💡Day 1: Explored the new database
+### :mailbox:Day 1: Explored the new database
 <img width="644" height="359" alt="{6712B6BD-6804-4882-8F42-4B3863F72D01}" src="https://github.com/user-attachments/assets/7f692fd9-62cb-4cfe-b698-97169253209d" />
 
 #### My Query
@@ -40,7 +40,7 @@ Resource: [Analyst Hive](analysthive.io/analyst-week)
 You learn what one row means, and you start to notice what looks odd."
 
 ---
-### 💡Day 2: Defined a business metric before measuring it
+### :mailbox:Day 2: Defined a business metric before measuring it
 <img width="651" height="331" alt="{41E0A6CD-DF6A-4B4A-BE0B-465091712C57}" src="https://github.com/user-attachments/assets/d4467811-2cc0-4ae5-b267-5f06b83f2650" />
 
 ### What do I do before counting again?
@@ -66,7 +66,7 @@ Write the definition down (time window, who's excluded, which statuses count) an
 so the next person gets the same answer."
 
 ---
-### 💡Day 3: Caught a sata quality problem
+### :mailbox:Day 3: Caught a sata quality problem
 <img width="647" height="330" alt="{8FE39CDC-C9E8-4BE4-9904-3D87BC362819}" src="https://github.com/user-attachments/assets/75497679-58c6-422b-ba83-ab65ae158b50" />
 
 ### Q1: Count the refunds
@@ -135,7 +135,7 @@ System migrations, duplicate loads and changed definitions cause more spikes tha
 Then look at the reason column: 59 of the dispenser's refunds say "leaking lid". That's the story leadership needs."
 
 ---
-### 💡Day 4: Reconciled two departments conflicting numbers
+### :mailbox:Day 4: Reconciled two departments conflicting numbers
 <img width="646" height="312" alt="{591EA12A-46AA-459C-9C03-230AB63E0B51}" src="https://github.com/user-attachments/assets/703764b5-cff0-459b-b4d5-bce4f32c0670" />
 
 ### Before I dig in, what would I ask Marcus and Priya?
