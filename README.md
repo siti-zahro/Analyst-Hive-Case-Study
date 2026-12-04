@@ -3,7 +3,8 @@
 
 ## Scenario
 I take role as a Junior Data Analyst at Goldcomb Goods Company.   
-Goldcomb Goods doesn't exist. It's a simulation. But the messy data, the vague questions and the 8am tickets are what the job actually looks like.   
+Goldcomb Goods doesn't exist. It's a simulation.   
+But the messy data, the vague questions and the 8am tickets are what the job actually looks like.   
 Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET each morning, Monday to Friday.
 
 ## Goldcomb Goods Database
