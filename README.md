@@ -1,4 +1,4 @@
-# Analyst-Hive-Study-Case
+# Analyst Hive: Study Case
 5-day simulated analyst job at Goldcomb Goods
 
 ## Scenario
