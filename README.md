@@ -345,7 +345,7 @@ JOIN refunded r ON r.month = s.month
 
 ---
 ## Summary
-> Your three findings for Marcus
+- Your three findings for Marcus
 Your numbers check out. Now the part that matters most: what should leadership take away?
 Write **three findings** from your whole week, not just today's ticket, a sentence or two each. Lead with the number, then say why it matters.
 Your numbers and everything you found this week are on the right. Use them for your findings.   
@@ -358,3 +358,8 @@ Your numbers and everything you found this week are on the right. Use them for y
 
 3. Sales Performance and Refunds   
    Marcus generated $299,482 in revenue compared to Priya's $258,721, outperforming Priya by $40,761. Meanwhile, the Drip-Free Glass Honey Dispenser was identified as the main refund culprit, suggesting a need to investigate potential product quality or customer satisfaction issues.
+
+### Overall Feedback
+> You didn't just answer the questions.   
+You checked whether they were the right questions, and whether the data could be trusted, before you sent a number.   
+That habit is what separates analysts from people who can write SQL.
