@@ -240,7 +240,7 @@ Present it as a bridge from one number to the other, never as `who's wrong`."*
 
 ### Q1: Sales by month
 Sales for each month, June to September 2026, Priya's way: UTC months, no cancelled orders.   
-One row per month, June first. Your Thursday query is in the editor to start from.
+One row per month, June first. Your Thursday query is in the editor to start from.   
 New today: date_trunc turns a timestamp into its month. See Months under SQL for today, below the tables.
 
 #### My Query :tm:
@@ -283,15 +283,78 @@ FROM refunds
   ORDER BY MONTH;
 ```
 **Results:** 
-refunded	MONTH
-3245.00	2026-06-01 00:00:00
-4303.00	2026-07-01 00:00:00
-4404.00	2026-08-01 00:00:00
-8068.00	2026-09-01 00:00:00
+| refunded	| MONTH |
+|:---|:---|
+| 3245.00	| 2026-06-01 00:00:00| 
+| 4303.00	| 2026-07-01 00:00:00| 
+| 4404.00	| 2026-08-01 00:00:00| 
+| 8068.00	| 2026-09-01 00:00:00| 
 
 ### Q3: Net Revenue by month
-
+Put them together: Net Revenue for each month = sales minus refunds, June first.   
+Your last two queries are in the editor as CTEs.   
+Extra credit (not graded): add the month-over-month change with LAG.
 
 #### My Query :tm:
-
+```sql
+-- Your last two queries, as CTEs. Name the columns (AS month, AS sales, AS refunds),
+-- then join them on month and subtract. No time zone shift: Priya cuts months in UTC.
+WITH sales AS (
+  -- Your Thursday query (Priya's September sales), as a starting point.
+  -- Change it to show each month, June to September 2026, June first.
+  -- No time zone shift today: Priya cuts months in UTC.
+    -- Your Marcus query. Change it to Priya's way: UTC months, no cancelled orders.
+    SELECT SUM(quantity*unit_price) as sales,
+      date_trunc('month', order_ts) as month
+      from order_items oi
+      JOIN orders o on oi.order_id=o.order_id
+      where order_ts >='2026-06-01' AND order_ts < '2026-10-01'
+    AND status != 'cancelled'
+  GROUP BY MONTH
+),
+refunded AS (
+  -- Refunds per month. Count each refund once:
+  -- the duplicates were logged at different times, so compare the month, not the exact time.
+  SELECT SUM(amount) as refunded, MONTH
+  FROM(SELECT DISTINCT amount, order_id,
+    DATE_TRUNC('month', refund_ts) as MONTH
+  FROM refunds
+    )
+    WHERE MONTH >= '2026-06-01' AND MONTH < '2026-10-01'
+    GROUP BY MONTH 
+    ORDER BY MONTH
+)
+  
+SELECT sales-refunded as net_revenue,
+  LAG(sales-refunded) OVER(ORDER BY s.MONTH) as changes
+FROM sales s
+JOIN refunded r ON r.month = s.month
+  ORDER BY s.MONTH;
+```
 **Results:** 
+| net_revenue	| changes| 
+| :---|:--- | 
+| 231975.00	| NULL| 
+| 233809.00	| 231975.00| 
+| 244489.00	| 233809.00| 
+| 258721.00	| 244489.00| 
+
+### ☕Performance Review
+**Senior analyst note**  
+*"A good summary leads with the number, says why it matters, and leaves out the work. Leadership doesn't need your SQL. They need to know what changed and what to do about it."*
+
+---
+## Summary
+> Your three findings for Marcus
+Your numbers check out. Now the part that matters most: what should leadership take away?
+Write **three findings** from your whole week, not just today's ticket, a sentence or two each. Lead with the number, then say why it matters.
+Your numbers and everything you found this week are on the right. Use them for your findings.   
+
+1. Revenue Growth   
+   Net revenue increased from $231,975 to $258,721, showing an overall growth of approximately 11.5%. This indicates a positive revenue trend throughout the reporting period.
+
+2. Customer Activity   
+   Monday recorded 49,478 customers, while Tuesday had 20,100 active customers. These figures provide insight into customer volume and engagement, which can help identify opportunities to improve customer retention.
+
+3. Sales Performance and Refunds   
+   Marcus generated $299,482 in revenue compared to Priya's $258,721, outperforming Priya by $40,761. Meanwhile, the Drip-Free Glass Honey Dispenser was identified as the main refund culprit, suggesting a need to investigate potential product quality or customer satisfaction issues.
