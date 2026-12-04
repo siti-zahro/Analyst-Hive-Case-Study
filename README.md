@@ -4,7 +4,8 @@ Started from exploring the [database](https://github.com/siti-zahro/Analyst-Hive
 then do the daily tasks provided: [Day 1](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#daily-tasks), 
 [Day 2](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-2-defined-a-business-metric-before-measuring-it), 
 [Day 3](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-3-caught-a-sata-quality-problem), 
-[Day 4](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-4-reconciled-two-departments-conflicting-numbers).   
+[Day 4](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#day-4-reconciled-two-departments-conflicting-numbers), and 
+[Day 5](https://github.com/siti-zahro/Analyst-Hive-Study-Case/blob/main/README.md#day-5-still-ongoing).
 
 ## 📌Scenario
 I take role as a Junior Data Analyst at Goldcomb Goods Company, a fake online store.   
