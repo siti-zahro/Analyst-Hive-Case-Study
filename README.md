@@ -7,7 +7,7 @@ Goldcomb Goods doesn't exist. It's a simulation.
 But the messy data, the vague questions and the 8am tickets are what the job actually looks like.   
 Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET each morning, Monday to Friday.
 
-## :hourglass_flowing_sand:Database
+## :floppy_disk:Database
 Resource: [Analyst Hive](analysthive.io/analyst-week)   
 
 <img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />
@@ -34,7 +34,7 @@ Resource: [Analyst Hive](analysthive.io/analyst-week)
 ```
 **Results:** 49478
 
-### ☕performance review
+### ☕Performance Review
 *Senior analyst note*    
 "Before you count anything, look at a few rows first (SELECT * FROM customers LIMIT 10).   
 You learn what one row means, and you start to notice what looks odd."
@@ -128,7 +128,7 @@ FROM X
 ```
 **Results:** Drip-Free Glass Honey Dispenser
 
-### ☕performance review
+### ☕Performance Review
 *Senior analyst note*   
 "When a number jumps, check the data before you blame the business.   
 System migrations, duplicate loads and changed definitions cause more spikes than customers do.   
@@ -202,7 +202,7 @@ FROM s, y
 
 **Results:** 258721
 
-### ☕performance review
+### ☕Performance Review
 *Senior analyst note*   
 "Here's the gap, step by step.   
 About half is the time zone: Sales' Sept 30 evening flash sale counts as September in Eastern time but lands on Oct 1 in UTC.   
