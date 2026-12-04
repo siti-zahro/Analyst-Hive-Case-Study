@@ -7,7 +7,7 @@ Goldcomb Goods doesn't exist. It's a simulation. But the messy data, the vague q
 Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET each morning, Monday to Friday.
 
 ## Goldcomb Goods Database
-<img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />   
+<img width="306" height="264" alt="{A3FC4F21-4FF6-44B8-BA3C-C6FEC2C87EFA}" src="https://github.com/user-attachments/assets/416747b4-e6f8-44d3-9f53-e453be234070" />      
 
 <img width="295" height="218" alt="{3680DA56-F9B0-4F4F-8C65-B725B3543176}" src="https://github.com/user-attachments/assets/3e4247fc-ed92-4b3e-b316-ab81af99e66a" />
 
@@ -23,23 +23,23 @@ Five days. Five SQL tickets. One performance review. One ticket lands at 8am ET 
 
 
 ## Daily Tasks
-### Day 1
+### Day 1: Explored the new database
 <img width="644" height="359" alt="{6712B6BD-6804-4882-8F42-4B3863F72D01}" src="https://github.com/user-attachments/assets/7f692fd9-62cb-4cfe-b698-97169253209d" />
 
-### My Query
+#### My Query
 ```sql
   SELECT COUNT(customer_id) FROM customers
 ```
 **Results:** 49478
-
-### Day 2
+---
+### Day 2: Defined a business metric before measuring it
 <img width="651" height="331" alt="{41E0A6CD-DF6A-4B4A-BE0B-465091712C57}" src="https://github.com/user-attachments/assets/d4467811-2cc0-4ae5-b267-5f06b83f2650" />
 
 ### What do I do before counting again?
 **Me:** Ask Dana how she defines active: over what time window, and should anyone be left out?   
 **Dana:** Thank you for asking instead of guessing. I'll send you the exact definition as soon as you start the ticket.
 
-### My Query
+#### My Query
 ```sql
 select count(DISTINCT o.customer_id)
 FROM customers c
@@ -50,8 +50,8 @@ AND order_ts > '2025-10-01' AND order_ts < '2026-10-01'
 AND is_test_account = 'false'
 ```
 **Results:** 20100
-
-### Day 3
+---
+### Day 3: Caught a sata quality problem
 <img width="647" height="330" alt="{8FE39CDC-C9E8-4BE4-9904-3D87BC362819}" src="https://github.com/user-attachments/assets/75497679-58c6-422b-ba83-ab65ae158b50" />
 
 ### Q1: Count the refunds
@@ -112,8 +112,8 @@ SELECT product_name
 FROM X
 ```
 **Results:** Drip-Free Glass Honey Dispenser
-
-### Day 4
+---
+### Day 4: Reconciled two departments conflicting numbers
 <img width="646" height="312" alt="{591EA12A-46AA-459C-9C03-230AB63E0B51}" src="https://github.com/user-attachments/assets/703764b5-cff0-459b-b4d5-bce4f32c0670" />
 
 ### Before I dig in, what would I ask Marcus and Priya?
@@ -123,7 +123,7 @@ FROM X
 ### Q1: Marcus's number
 Start with Marcus. Rebuild Gross Sales for September 2026 his team's way: every order placed, any status, with the month cut in Eastern time.
 
-### My Query
+#### My Query
 ```sql
 with eastern as(
   select order_id, order_ts - INTERVAL '4 HOUR' as tanggal
@@ -134,3 +134,47 @@ from order_items oi
 JOIN eastern e on oi.order_id=e.order_id
 where tanggal >='2026-09-01' AND tanggal < '2026-10-01'
 ```
+**Results:** 299482
+
+### Q2: Priya's sales
+Now Priya's side, starting with sales: September 2026 sales, leaving out cancelled orders, with the month cut in UTC (no time shift). Don't subtract refunds yet.
+
+#### My Query
+```sql
+-- Your Marcus query. Change it to Priya's way: UTC months, no cancelled orders.
+SELECT SUM(quantity*unit_price) as sales
+  from order_items oi
+  JOIN orders o on oi.order_id=o.order_id
+  where order_ts >='2026-09-01' AND order_ts < '2026-10-01'
+AND status != 'cancelled'
+```
+**Results:** 266789
+
+### Q2: 
+
+#### My Query
+```sql
+-- Your sales query from the last step, as a CTE (a named query you can use below).
+-- Add September's refunds and subtract them.
+WITH s AS (
+  -- Your Marcus query. Change it to Priya's way: UTC months, no cancelled orders.
+  SELECT SUM(quantity*unit_price) as sales
+    from order_items oi
+    JOIN orders o on oi.order_id=o.order_id
+    where order_ts >='2026-09-01' AND order_ts < '2026-10-01'
+    AND o.status <> 'cancelled'
+),
+
+y as(
+  SELECT SUM(amount) AS refunded
+  FROM (
+    SELECT DISTINCT order_id, amount
+    FROM refunds
+    where refund_ts >='2026-09-01' AND refund_ts < '2026-10-01')
+)
+  
+SELECT sales-refunded as refunded
+FROM s, y
+```
+
+**Results:** 258721
