@@ -1,4 +1,4 @@
-# :chart_with_upwards_trend:Analyst Hive: Study Case
+# :chart_with_upwards_trend:Analyst Hive: Case Study
 5-day simulated analyst job at Goldcomb Goods by [Analyst Hive](analysthive.io/analyst-week).   
 Started from exploring the [database](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#floppy_diskdatabase),
 then do the daily tasks provided: [day 1](https://github.com/siti-zahro/Analyst-Hive-Study-Case/tree/main#daily-tasks), 
